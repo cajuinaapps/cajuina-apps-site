@@ -1,0 +1,14 @@
+.privacy-page .privacy-main {padding-top:clamp(24px,5vw,56px);overflow-wrap:anywhere}
+.privacy-page .nav-cta {white-space:nowrap}
+.privacy-main .privacy-tabs {display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.privacy-main .privacy-tabs a {padding:10px 18px;border:1px solid var(--line);border-radius:28px;text-decoration:none;font-size:.95rem;font-weight:600}
+.privacy-tabs a[aria-current=page],.privacy-tabs a:hover {background:var(--green);color:var(--paper)}
+.privacy-main .eyebrow {color:var(--orange)}
+.privacy-main h1 {font-size:clamp(2rem,5.4vw,3.6rem);margin:12px 0 16px}
+.privacy-main .summary {background:#eaf0e7;color:var(--green);padding:20px 24px;border-radius:16px;margin:28px 0}
+@media(max-width:440px){
+ .privacy-page .site-header {gap:10px;padding-inline:16px}
+ .privacy-page .brand-logo {width:130px}
+ .privacy-page .nav-cta {padding:9px 12px;font-size:.86rem}
+ .privacy-main .privacy-tabs a {padding:11px 12px;font-size:.87rem}
+}
